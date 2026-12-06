@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy & Terms — CNC Tools PRO / LITE</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --border: #1f2937;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --acc: #06b6d4;
+    --warn: #f59e0b;
+    --warn-bg: rgba(245, 158, 11, 0.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 24px 16px 64px;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 24px;
+  }
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+    margin-bottom: 22px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 1.45rem;
+    color: #fff;
+    letter-spacing: 0.3px;
+  }
+  .meta {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .lang-switch {
+    display: flex;
+    gap: 8px;
+  }
+  .lang-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .lang-btn.active {
+    background: var(--acc);
+    color: #000;
+    border-color: var(--acc);
+  }
+  h2 {
+    color: var(--acc);
+    font-size: 1.1rem;
+    margin-top: 26px;
+    margin-bottom: 8px;
+    border-left: 3px solid var(--acc);
+    padding-left: 10px;
+  }
+  p, li {
+    color: var(--text);
+    font-size: 0.95rem;
+  }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .warn-box {
+    background: var(--warn-bg);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 18px 0;
+  }
+  .warn-box strong { color: var(--warn); }
+  a { color: var(--acc); }
+  .footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+    text-align: center;
+  }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>CNC Tools PRO / LITE</h1>
+      <div class="meta">Privacy Policy, Terms of Use &amp; Engineering Disclaimer · Effective Date: December 6, 2026</div>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+      <button class="lang-btn" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+  </div>
+
+  <!-- ENGLISH VERSION -->
+  <div id="content-en">
+    <p>This Privacy Policy and Terms of Use document governs your use of the mobile application <strong>CNC Tools PRO / LITE</strong> (the "Application"), developed and published by <strong>Abdurrahman Yılmaz (XeRo)</strong> ("Developer", "we", "us"). By downloading, installing, or using the Application, you agree to the terms below.</p>
+
+    <h2>1. Offline-First Architecture &amp; Local Data</h2>
+    <p>CNC Tools PRO / LITE is designed as an <strong>offline-first engineering suite</strong>. We do <strong>not</strong> operate external user-tracking servers, require account registration, or collect personally identifiable information (such as your name, email address, phone number, or precise GPS location).</p>
+    <ul>
+      <li><strong>Local Storage:</strong> Your machine presets, custom shop tools ("My Shop Tools"), BOM lists, theme preferences, and language settings are stored strictly locally on your device using standard local storage.</li>
+      <li><strong>Data Control &amp; Deletion:</strong> Because your data stays on your device, you can permanently delete all locally stored data at any time by clearing the Application's cache/storage in your Android settings or uninstalling the Application.</li>
+    </ul>
+
+    <h2>2. Third-Party Services (Payments &amp; Ads)</h2>
+    <p>To support free features and process PRO upgrades securely, the Application may integrate trusted third-party SDKs:</p>
+    <ul>
+      <li><strong>Google Play Billing / RevenueCat:</strong> In-app purchases and PRO subscriptions (Annual or Lifetime) are processed exclusively by Google Play and managed via RevenueCat. We never receive or store your credit card or banking details. Anonymous purchase tokens/receipts are used solely to verify and restore your PRO entitlement.</li>
+      <li><strong>Google AdMob (LITE Version Only):</strong> If ads are displayed in the free LITE tier, Google AdMob may collect device identifiers (such as Android Advertising ID) and coarse diagnostic data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Upgrading to PRO removes all advertisements.</li>
+    </ul>
+
+    <h2>3. Children's Privacy</h2>
+    <p>This Application is a professional mechanical engineering and CNC manufacturing tool intended for adults and industry professionals. We do not knowingly collect any data from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+    <h2>4. CRITICAL ENGINEERING &amp; MACHINING LIABILITY DISCLAIMER</h2>
+    <div class="warn-box">
+      <strong>MANDATORY SAFETY NOTICE:</strong> All calculations, cutting parameters (Vc, RPM, fz, feed rates, power, torque), G/M-code outputs, 3D toolpath simulations, GD&amp;T interpretations, ISO fits, structural/beam/fatigue/Kt analyses, and MIM process recommendations generated by this Application are provided strictly for <strong>informational, educational, and preliminary estimation purposes</strong>.
+    </div>
+    <ul>
+      <li><strong>No Guarantee of Machine Safety:</strong> Real-world CNC machining and mechanical design depend on machine rigidity, spindle condition, workholding, tool wear, material batch variations, and operator setup. You must independently verify all G-code, offsets, clearances, and structural safety factors before running any CNC machine or manufacturing any part.</li>
+      <li><strong>Limitation of Liability:</strong> To the maximum extent permitted by applicable law, the Developer shall <strong>not</strong> be held liable for any direct, indirect, incidental, consequential, or special damages—including but not limited to <strong>CNC machine crashes, broken tooling, scrapped workpieces, production downtime, structural part failure, property damage, financial loss, or personal injury</strong>—arising from the use or inability to use this Application.</li>
+      <li><strong>"AS IS" Basis:</strong> The Application is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied.</li>
+    </ul>
+
+    <h2>5. Intellectual Property Rights</h2>
+    <p>All source code, UI/UX layouts, custom SVG/Canvas technical diagrams, 3D simulations, calculation engines, curated databases, and branding ("CNC Tools PRO", "XeRo") are the exclusive intellectual property of the Developer. Unauthorized copying, reverse engineering, redistribution, resale, or republishing of the Application or its assets is strictly prohibited.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy and Terms of Use periodically to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have questions regarding this Privacy Policy, licensing, or support, please contact us at:<br>
+    <strong>Developer:</strong> Abdurrahman Yılmaz (XeRo)<br>
+    <strong>Email:</strong> <a href="mailto:srdrylmz13@gmail.com">srdrylmz13@gmail.com</a></p>
+  </div>
+
+  <!-- TURKISH VERSION -->
+  <div id="content-tr" class="hidden">
+    <p>Bu Gizlilik Politikası ve Kullanım Koşulları metni, <strong>Abdurrahman Yılmaz (XeRo)</strong> ("Geliştirici") tarafından geliştirilen ve yayınlanan <strong>CNC Tools PRO / LITE</strong> mobil uygulamasının ("Uygulama") kullanımını düzenler. Uygulamayı indirerek, kurarak veya kullanarak aşağıdaki şartları kabul etmiş sayılırsınız.</p>
+
+    <h2>1. Çevrimdışı (Offline-First) Yapı ve Yerel Veriler</h2>
+    <p>CNC Tools PRO / LITE, <strong>çevrimdışı öncelikli bir mühendislik paketi</strong> olarak tasarlanmıştır. Kullanıcı takibi yapan harici sunucular işletmiyoruz, hesap/üyelik kaydı istemiyoruz ve kişisel olarak tanımlanabilir verilerinizi (ad, e-posta, telefon numarası, hassas GPS konumu vb.) toplamıyoruz.</p>
+    <ul>
+      <li><strong>Yerel Depolama (Local Storage):</strong> Tezgah ayarlarınız, özel atölye takımlarınız ("Atölye Takımlarım"), BOM kesim listeleriniz, tema ve dil tercihleriniz yalnızca kendi cihazınızda yerel olarak saklanır.</li>
+      <li><strong>Veri Kontrolü ve Silme:</strong> Verileriniz yalnızca cihazınızda tutulduğu için, Android uygulama ayarlarından önbelleği/verileri temizleyerek veya Uygulamayı kaldırarak tüm verilerinizi dilediğiniz zaman kalıcı olarak silebilirsiniz.</li>
+    </ul>
+
+    <h2>2. Üçüncü Taraf Hizmetler (Ödeme ve Reklam)</h2>
+    <p>Ücretsiz sürümü desteklemek ve PRO yükseltmelerini güvenle işlemek için Uygulama aşağıdaki güvenilir üçüncü taraf altyapılarını kullanabilir:</p>
+    <ul>
+      <li><strong>Google Play Faturalandırma / RevenueCat:</strong> Uygulama içi satın almalar ve PRO lisansları (Yıllık veya Ömür Boyu) yalnızca Google Play üzerinden işlenir ve RevenueCat aracılığıyla doğrulanır. Kredi kartı veya banka bilgileriniz tarafımızca kesinlikle görülmez ve saklanmaz.</li>
+      <li><strong>Google AdMob (Yalnızca LITE Sürüm):</strong> Ücretsiz LITE sürümde reklam gösterilmesi halinde Google AdMob, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> kapsamında cihaz reklam kimliği ve temel tanılama verilerini işleyebilir. PRO sürüme geçildiğinde tüm reklamlar kaldırılır.</li>
+    </ul>
+
+    <h2>3. Çocukların Gizliliği</h2>
+    <p>Bu Uygulama, yetişkinlere ve endüstri profesyonellerine yönelik bir makine mühendisliği ve CNC imalat aracıdır. 13 yaşın altındaki çocuklardan bilerek hiçbir veri toplanmaz.</p>
+
+    <h2>4. KRİTİK MÜHENDİSLİK VE İMALAT SORUMLULUK REDDİ</h2>
+    <div class="warn-box">
+      <strong>ZORUNLU GÜVENLİK UYARISI:</strong> Bu Uygulama tarafından üretilen tüm hesaplamalar, kesme parametreleri (Vc, RPM, fz, ilerleme, güç, tork), G/M kodları, 3D takım yolu simülasyonları, GD&amp;T yorumları, ISO geçmeler, kiriş/yorulma/Kt mukavemet analizleri ve MIM proses önerileri yalnızca <strong>bilgilendirme, eğitim ve ön tahmin amaçlıdır</strong>.
+    </div>
+    <ul>
+      <li><strong>Tezgah ve Tasarım Güvenliği:</strong> Gerçek CNC işleme ve mekanik tasarım sonuçları; tezgah rijitliği, iş mili durumu, bağlama ekipmanı, takım aşınması, malzeme sertlik farkları ve operatör kurulumuna doğrudan bağlıdır. Üretilen tüm G-kodlarını, ofsetleri, boşlukları ve emniyet katsayılarını tezgaha veya üretime almadan önce bağımsız olarak doğrulamak tamamen kullanıcının sorumluluğundadır.</li>
+      <li><strong>Sorumluluğun Sınırlandırılması:</strong> Yürürlükteki yasaların izin verdiği azami ölçüde Geliştirici; Uygulamanın kullanımından veya kullanılamamasından doğabilecek <strong>CNC tezgah çarpışması, takım kırılması, hatalı/hurda parça üretimi, üretim duruşu, yapısal parça hasarı, maddi kayıp veya bedensel yaralanma</strong> dahil hiçbir doğrudan, dolaylı veya arızi zarardan sorumlu tutulamaz.</li>
+      <li><strong>"OLDUĞU GİBİ" Sunum:</strong> Uygulama, açık veya zımni herhangi bir garanti verilmeksizin "OLDUĞU GİBİ" (AS IS) sunulmaktadır.</li>
+    </ul>
+
+    <h2>5. Fikri Mülkiyet Hakları</h2>
+    <p>Uygulamanın tüm kaynak kodları, arayüz tasarımları, teknik SVG/Canvas diyagramları, 3D simülasyonları, hesaplama motorları, veri tabanları ve marka unsurları ("CNC Tools PRO", "XeRo") Geliştiricinin münhasır fikri mülkiyetidir. İzinsiz kopyalanması, tersine mühendislik yapılması, dağıtılması veya yeniden yayınlanması kesinlikle yasaktır.</p>
+
+    <h2>6. Politika Güncellemeleri</h2>
+    <p>Bu Gizlilik Politikası ve Kullanım Koşulları zaman zaman güncellenebilir. Güncellemeler bu sayfada yeni yürürlük tarihi ile yayınlanır.</p>
+
+    <h2>7. İletişim</h2>
+    <p>Gizlilik politikası, lisanslama veya destek konularında bizimle iletişime geçebilirsiniz:<br>
+    <strong>Geliştirici:</strong> Abdurrahman Yılmaz (XeRo)<br>
+    <strong>E-posta:</strong> <a href="mailto:srdrylmz13@gmail.com">srdrylmz13@gmail.com</a></p>
+  </div>
+
+  <div class="footer">
+    &copy; 2026 Abdurrahman Yılmaz (XeRo) · CNC Tools PRO / LITE · All Rights Reserved.
+  </div>
+</div>
+
+<script>
+function setLang(l){
+  document.getElementById('content-en').classList.toggle('hidden', l !== 'en');
+  document.getElementById('content-tr').classList.toggle('hidden', l !== 'tr');
+  document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  document.getElementById('btn-tr').classList.toggle('active', l === 'tr');
+}
+</script>
+</body>
+</html>
